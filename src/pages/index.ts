@@ -1,5 +1,6 @@
 import type { ComponentType } from "react";
 import { LandingPage, Page404 } from "./public";
+import AboutUs from "./public/AboutUs";
 
 interface IPage {
   path: string;
@@ -10,6 +11,10 @@ const Pages: IPage[] = [
   {
     path: "/",
     comp: LandingPage,
+  },
+  {
+    path: "/about-us",
+    comp: AboutUs,
   },
   {
     path: "*",
