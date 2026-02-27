@@ -14,23 +14,25 @@ const LocationMap = () => {
   const encodedQuery = encodeURIComponent(query);
 
   return (
-    <div className="w-full bg-gray-50 flex flex-col items-center pt-16">
-      <div className="px-6 text-center mb-10">
+    <div className="w-full bg-gray-50 flex flex-col items-center py-16">
+      <div className="px-6 text-center mb-10 mt-8">
         <h2 className="text-4xl md:text-5xl font-extrabold text-[#0B1525] tracking-tight">
           This is where you can find us
         </h2>
       </div>
-      <div className="w-full h-[400px] md:h-[500px]">
-        <iframe
-          title="Parish Location Map"
-          width="100%"
-          height="100%"
-          style={{ border: 0 }}
-          loading="lazy"
-          allowFullScreen
-          referrerPolicy="no-referrer-when-downgrade"
-          src={`https://maps.google.com/maps?q=${encodedQuery}&t=k&z=15&ie=UTF8&output=embed`}
-        ></iframe>
+      <div className="w-full max-w-[1400px] px-4 md:px-8 h-[350px] md:h-[450px] lg:h-[500px] mb-8">
+        <div className="w-full h-full rounded-3xl overflow-hidden shadow-2xl border border-gray-200">
+          <iframe
+            title="Parish Location Map"
+            width="100%"
+            height="100%"
+            style={{ border: 0 }}
+            loading="lazy"
+            allowFullScreen
+            referrerPolicy="no-referrer-when-downgrade"
+            src={`https://maps.google.com/maps?q=${encodedQuery}&t=k&z=15&ie=UTF8&output=embed`}
+          ></iframe>
+        </div>
       </div>
     </div>
   );
