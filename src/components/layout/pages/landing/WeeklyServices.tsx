@@ -31,12 +31,12 @@ const WeeklyServices = () => {
           {duplicatedServices.map((service, i) => (
             <div
               key={i}
-              className="min-w-[300px] h-[350px] md:min-w-[400px] md:h-[450px] shrink-0 rounded-3xl overflow-hidden shadow-2xl relative border border-gray-800/80 transition-transform duration-300 hover:scale-[1.02]"
+              className="w-[85vw] md:w-[400px] shrink-0 rounded-3xl overflow-hidden shadow-2xl relative border border-gray-800/80 transition-transform duration-300 hover:scale-[1.02]"
             >
               <img
                 src={service.img}
                 alt={service.title}
-                className="w-full h-full object-cover"
+                className="w-full h-auto"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent pointer-events-none" />
               <div className="absolute bottom-6 left-6 right-6">
