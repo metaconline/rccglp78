@@ -1,0 +1,834 @@
+[
+  {
+    "zone_name": "BREAKTHROUGH CATHEDRAL ZONE",
+    "areas": [
+      {
+        "area_name": "BREAKTHROUGH CATHEDRAL AREA",
+        "parishes": [
+          {
+            "church_name": "BREAKTHROUGH CATHEDRAL(Province HQ)",
+            "pastor_name": "PASTOR OLUSEYE ADENIYI",
+            "pastor_phone": "8023057145",
+            "address": "RCCG LP 78, 1 WURAOLA STR, REDEEMED B/STOP OFF AIT RD, KOLLINGTON ALAGBADO LAGOS",
+            "socials": [
+              {
+                "id": "facebook",
+                "link": "https://www.facebook.com/rccglp78/"
+              },
+              {
+                "id": "instagram",
+                "link": "https://www.instagram.com/rccglp78/"
+              },
+              {
+                "id": "twitter",
+                "link": "https://twitter.com/rccglp78/"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "TESTIMONY ZONE",
+    "areas": [
+      {
+        "area_name": "TESTIMONY AREA",
+        "parishes": [
+          {
+            "church_name": "TESTIMONY",
+            "pastor_name": "PST.ELUYERA DEPO",
+            "pastor_phone": "8067878805",
+            "address": "9 Salem Ewupe, Ota"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "PEACE CHAPEL ZONE",
+    "areas": [
+      {
+        "area_name": "PEACE CHAPEL AREA",
+        "parishes": [
+          {
+            "church_name": "PEACE CHAPEL",
+            "pastor_name": "ADEYEMI OWOLABI",
+            "pastor_phone": "8033330371",
+            "address": "By Berger junction, Ejio village, off Lagos-Abeokuta Rd, Ogun state."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "BRIGHT AND MORNING STAR ZONE",
+    "areas": [
+      {
+        "area_name": "BRIGHT AND MORNING STAR AREA",
+        "parishes": [
+          {
+            "church_name": "BRIGHT AND MORNING STAR",
+            "pastor_name": "PASTOR OLUSOLA ODEYINKA",
+            "pastor_phone": "8023241259",
+            "address": "4,SundayOlagbeje Str. Off Egar rd Iyesi Ota Sangho"
+          },
+          {
+            "church_name": "NEW THING (BRIGHT AND MORNING STAR)",
+            "pastor_name": "DCN ABIOLA GBENGA E.",
+            "pastor_phone": "8166534448",
+            "address": "31, Kolufewo Ifesowapo street off Ikosi Rd, Iyesi-Ota"
+          }
+        ]
+      },
+      {
+        "area_name": "MERCY SEAT AREA",
+        "parishes": [
+          {
+            "church_name": "MERCY SEAT",
+            "pastor_name": "A/P ADENIJI SEUN",
+            "pastor_phone": "8064412936",
+            "address": "Ijaba, Iyesi Ota"
+          },
+          {
+            "church_name": "HABITATION OF GLORY",
+            "pastor_name": "DEACON ADEDAYO OSHISANYA",
+            "pastor_phone": "8034794052",
+            "address": "Abiola Gasline Beside Extra Large Farm, by Aiyedogbon Block Industry, Iyesi, Ota Ogun"
+          }
+        ]
+      },
+      {
+        "area_name": "SOLUTION CENTRE AREA",
+        "parishes": [
+          {
+            "church_name": "SOLUTION CENTRE",
+            "pastor_name": "PST DOSUMU MICHAEL OLUROTIMI",
+            "pastor_phone": "7065298949",
+            "address": "Progress Ave,Elshadai, Iyesi, Ijaba, Ota, Ogun State"
+          },
+          {
+            "church_name": "PRAISE TABERNACLE",
+            "pastor_name": "MRS. TAIWO BUSAYO MOJISOLA",
+            "pastor_phone": "8101314848",
+            "address": "EKOTEDO CLOSE, OFF ILASA RD, IYESI - OTA, OGUN STATE."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "CITY OF GOD ZONE",
+    "areas": [
+      {
+        "area_name": "CITY OF GOD AREA",
+        "parishes": [
+          {
+            "church_name": "CITY OF GOD",
+            "pastor_name": "PASTOR DARE DENKI",
+            "pastor_phone": "7062035049",
+            "address": "Afobaje Str, Behind Eyo House, Okeola Ota"
+          },
+          {
+            "church_name": "CORNER STONE",
+            "pastor_name": "OKUNOLA MICHAEL OLUFEMI",
+            "pastor_phone": "8032372351",
+            "address": "17 Kazim Akindala Street, Ojubanire Community, Itele road, Ota"
+          },
+          {
+            "church_name": "WAVE OF GLORY PARISH",
+            "pastor_name": "DEACON OGUNDADEGBE ALEX",
+            "pastor_phone": "9034105985",
+            "address": "OLOSUN ROAD, OTA"
+          }
+        ]
+      },
+      {
+        "area_name": "CITY OF MIRACLE AREA",
+        "parishes": [
+          {
+            "church_name": "CITY OF MIRACLE",
+            "pastor_name": "SAMUEL KUFORIJI",
+            "pastor_phone": "8062885942",
+            "address": "43 AYANLEKE AYANSHUSI STR.OLOSUN OTA."
+          },
+          {
+            "church_name": "PERPECTUAL LIGHT CHAPEL",
+            "pastor_name": "BRO. OGUNDARE BUKUMI",
+            "pastor_phone": "8060938124",
+            "address": "NO. 17 KAZEEM AKINGBALA STREET, DYNAMICS BUS STOP, ITELE ROAD."
+          }
+        ]
+      },
+      {
+        "area_name": "OVERCOMERS AREA",
+        "parishes": [
+          {
+            "church_name": "OVERCOMERS",
+            "pastor_name": "PASTOR OLUDAIRO KAYODE SUNDAY",
+            "pastor_phone": "8034048180",
+            "address": "Tejumade Street, Victory Estate after Thamis Bar, Iyesi Ota"
+          },
+          {
+            "church_name": "CHAPEL OF RESURRECTION",
+            "pastor_name": "DEAC. FADIYA MICHAEL",
+            "pastor_phone": "8055333763",
+            "address": "LE-COMPANION COLLEGE, LE-Companion b/stop, Ilasa Rd, Iyesi Ota, Ogun state."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "DIVINE PAVILLION ZONE",
+    "areas": [
+      {
+        "area_name": "DIVINE PAVILLION AREA",
+        "parishes": [
+          {
+            "church_name": "DIVINE PAVILLION",
+            "pastor_name": "PASTOR ALABI EMMANUEL BABATUNDE",
+            "pastor_phone": "7032166587",
+            "address": "16, Bello street, Ojusango Ifo Ogun state"
+          },
+          {
+            "church_name": "PRAISE SANCTUARY",
+            "pastor_name": "A/P OKHIDE MOSES",
+            "pastor_phone": "8062774053",
+            "address": "UPPER ROOM PRAYER MOUNTAIN, OFF EKUNDAYO, IBOGUN, OGUN STATE"
+          }
+        ]
+      },
+      {
+        "area_name": "PERFECT GIFT PARISH AREA",
+        "parishes": [
+          {
+            "church_name": "PERFECT GIFT PARISH",
+            "pastor_name": "A/P POPOOLA JOSEPH",
+            "pastor_phone": "8021490123",
+            "address": "3, VILLAGE ROAD, BESIDES HIGHER HEIGHT FILLING STATION, OFF EJIO OGUN STATE."
+          },
+          {
+            "church_name": "LAND OF SIGNS AND WONDERS",
+            "pastor_name": "DEACON ADENIKEN. S. E.",
+            "pastor_phone": "8036267292",
+            "address": "Plot 6, Faluade street, by Ewekoro Hospital, Off Bokuru Road, Imode Arigbajo."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "GATE OF HEAVEN ZONE",
+    "areas": [
+      {
+        "area_name": "GATE OF HEAVEN AREA",
+        "parishes": [
+          {
+            "church_name": "GATE OF HEAVEN",
+            "pastor_name": "PASTOR JIDE OLOGEDE",
+            "pastor_phone": "8029051932",
+            "address": "PLOT 1, ROAD G, GALAXY ESTATE, BEHIND OBASANJO FARM, OTA"
+          },
+          {
+            "church_name": "SANCTUARY OF PEACE",
+            "pastor_name": "DEACON OLUSOLA KAYODE ALADE",
+            "pastor_phone": "8155113974",
+            "address": "71, Dele Ajewole str, Oloko/Okobale Ota."
+          }
+        ]
+      },
+      {
+        "area_name": "CITY OF REFUGE AREA",
+        "parishes": [
+          {
+            "church_name": "CITY OF REFUGE",
+            "pastor_name": "A/P ALAO PETER ABIODUN",
+            "pastor_phone": "8023087741",
+            "address": "50,Olosun Road, Ota"
+          },
+          {
+            "church_name": "GILGAL",
+            "pastor_name": "DEACON ADEWUMI SUNDAY",
+            "pastor_phone": "8153603926",
+            "address": "Abayomi Str, Jury Hotel hall, Osi-Otta Ogun St"
+          },
+          {
+            "church_name": "WIND OF CHANGE",
+            "pastor_name": "DEACON ODERINDE ADEKUNLE",
+            "pastor_phone": "8033554059",
+            "address": "Emmanuel Bankole Street"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "GREAT SHEPHERD ZONE",
+    "areas": [
+      {
+        "area_name": "GREAT SHEPHERD AREA",
+        "parishes": [
+          {
+            "church_name": "GREAT SHEPHERD",
+            "pastor_name": "PASTOR MRS JAMES FLORENCE",
+            "pastor_phone": "8062812084",
+            "address": "Opposite Iya ekiti food canteen,Shojuolu road,Ifo."
+          },
+          {
+            "church_name": "COMPLETE RESTORATION",
+            "pastor_name": "STEPHEN AKINBODE ELUSANMI",
+            "pastor_phone": "7040047662",
+            "address": "Divinefavourcollege, Alumuku orile, Ifo, Ogun state"
+          }
+        ]
+      },
+      {
+        "area_name": "GLORY LAND AREA",
+        "parishes": [
+          {
+            "church_name": "GLORY LAND",
+            "pastor_name": "DCN ADEWAMIKA KEHINDE",
+            "pastor_phone": "2347038635411",
+            "address": "Oko Baba Oyo Area,power line ifo"
+          },
+          {
+            "church_name": "CHRIST'S PALACE",
+            "pastor_name": "A/P NWOSU CHRISTIAN",
+            "pastor_phone": "8034440051",
+            "address": "OLORUNSOGO NEW LAYOUT, IFO, OGUN STATE"
+          },
+          {
+            "church_name": "NEW HOPE",
+            "pastor_name": "BRO. SAMSON ADAFIN",
+            "pastor_phone": "7032288117",
+            "address": "ORIDAMISI ESTATE, OLOKEMEJI AREA, IFO LGA, OGUN STATE"
+          }
+        ]
+      },
+      {
+        "area_name": "RCCG TESTIMONY ASSEMBLY AREA",
+        "parishes": [
+          {
+            "church_name": "RCCG TESTIMONY ASSEMBLY",
+            "pastor_name": "A/P SOJI OLAGUNJU",
+            "pastor_phone": "8052019870",
+            "address": "Egbeda Village, Cooker, Ifo"
+          },
+          {
+            "church_name": "COVENANT",
+            "pastor_name": "BROTHER SAMSON MICHAEL",
+            "pastor_phone": "7017850195",
+            "address": "RCCG ABDUL, IBOGUN, EGBEDA"
+          },
+          {
+            "church_name": "GOOD NEWS",
+            "pastor_name": "BRO. THEOPHILUS OLADOKUN",
+            "pastor_phone": "7037952276",
+            "address": "Ibogun Fayelu Olorunda Road, Ibogun Fayelu"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "HOLY GHOST CENTRE ZONE",
+    "areas": [
+      {
+        "area_name": "HOLY GHOST CENTRE AREA",
+        "parishes": [
+          {
+            "church_name": "HOLY GHOST CENTRE",
+            "pastor_name": "PASTOR FRANCIS ADEBAYO",
+            "pastor_phone": "8171839776",
+            "address": "Holy Ghost Centre Parish, opposite Vision Block Industry, Faluade Road, Ewupe, Ota"
+          },
+          {
+            "church_name": "CHRIST CHAPEL",
+            "pastor_name": "DEACON JAMES OMOARUKHE.",
+            "pastor_phone": "8166328447",
+            "address": "10,Oluwole Fagbote Street, Ewupe, Ota"
+          }
+        ]
+      },
+      {
+        "area_name": "LION OF JUDAH AREA",
+        "parishes": [
+          {
+            "church_name": "LION OF JUDAH",
+            "pastor_name": "PASTOR JOSEPH TAIWO",
+            "pastor_phone": "8033538894",
+            "address": "Etuk Akpan Lane, 10 Acres, off Ewupe Road, beside Prudent College, Otta"
+          },
+          {
+            "church_name": "AMAZING GRACE",
+            "pastor_name": "BRO. AKINTOYE BABATUNDE",
+            "pastor_phone": "7041710293",
+            "address": "No. 7, Ahmed Akintola, Abestoss b/stop, behinde Lincoln Hotel Sango Igbala."
+          },
+          {
+            "church_name": "EVERLASTING GOD",
+            "pastor_name": "ADEKUNLE AROJOJOYE",
+            "pastor_phone": "7082146094",
+            "address": "GOD HERITAGE WAY, OFF LABUJA RD, EWUPE OTA"
+          },
+          {
+            "church_name": "HOUSE OF GOD",
+            "pastor_name": "DAMILARE SOETAN",
+            "pastor_phone": "8139396917",
+            "address": "BESIDE BERYCHRYSOLITE SCH, AYO NIO STR, EWUPE OTA"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "KINGS PALACE ZONE",
+    "areas": [
+      {
+        "area_name": "KINGS PALACE AREA",
+        "parishes": [
+          {
+            "church_name": "KINGS PALACE",
+            "pastor_name": "PASTOR (MRS.) PATIENCE OKOLIE",
+            "pastor_phone": "8062802074",
+            "address": "52, Old Ota Rd, Moshalashi"
+          },
+          {
+            "church_name": "HIGHER GROUND",
+            "pastor_name": "DCN TOKUNBO ADEJALA",
+            "pastor_phone": "8023339095",
+            "address": "6,Osenatu Ilo"
+          },
+          {
+            "church_name": "IN HIS PRESENCE",
+            "pastor_name": "DEACONESS ADEOLA OLUSOLA",
+            "pastor_phone": "9068172713",
+            "address": "39 Alafia Str. Alagbado"
+          }
+        ]
+      },
+      {
+        "area_name": "GATE OF HEAVEN SANCTUARY AREA",
+        "parishes": [
+          {
+            "church_name": "GATE OF HEAVEN SANCTUARY",
+            "pastor_name": "DCN BAMIDELE BABALOGBON",
+            "pastor_phone": "7030564464",
+            "address": "1, JOLADE STREET, IKOLA-AGBENAJE, ALAGBADO, LAGOS"
+          },
+          {
+            "church_name": "FLOOD GATES OF HEAVEN",
+            "pastor_name": "DCN. ADELUSI",
+            "pastor_phone": "8162591188",
+            "address": "21, Alhaji Ahmed, Street, Alaso, Alagbado"
+          },
+          {
+            "church_name": "FULLNESS OF WONDERS",
+            "pastor_name": "ONYEDI BEN ILODI",
+            "pastor_phone": "8028427858",
+            "address": "26, Church Street, Alaso Amikanle, Alagbado Lagos."
+          },
+          {
+            "church_name": "JOY UNSPEAKABLE",
+            "pastor_name": "DEAC. JAMES FOLORUNSHO ALUKO",
+            "pastor_phone": "8023853006",
+            "address": "Klm 2 Itele Road by PPL Petrol Station Ota."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "LIFE TRANSFORMATION ZONE",
+    "areas": [
+      {
+        "area_name": "LIFE TRANSFORMATION AREA",
+        "parishes": [
+          {
+            "church_name": "LIFE TRANSFORMATION",
+            "pastor_name": "PASTOR BADEJO TUNDE MICHAEL",
+            "pastor_phone": "8037183094",
+            "address": "Triumphant avenue,off luth estate road, evergreen estate,Tigbo-ilu, ilogbo, Ota"
+          },
+          {
+            "church_name": "REDEEMERS ASSEMBLY",
+            "pastor_name": "OPADELE ABIDEMI",
+            "pastor_phone": "8039575358",
+            "address": "Diamond Estate, Igbusi Rd, Iyana Ilogbo, Ifo"
+          },
+          {
+            "church_name": "ROYAL",
+            "pastor_name": "DCN DARAMOLA",
+            "pastor_phone": "8060905502",
+            "address": "Balogun Village"
+          },
+          {
+            "church_name": "ULTIMATE BREAKTHROUGH (LIFE TRANSFORMATION)",
+            "pastor_name": "DCN OWOLABI OLUWAFEMI O",
+            "pastor_phone": "8171293538",
+            "address": "Opp. Adeboye block ind. Iju road Ilogbo Town, Ota."
+          }
+        ]
+      },
+      {
+        "area_name": "DOMINION AREA",
+        "parishes": [
+          {
+            "church_name": "DOMINION",
+            "pastor_name": "A/P OBAFEMI ADEYEMO",
+            "pastor_phone": "8037162880",
+            "address": "Iwoye, Yewa Ogun State"
+          },
+          {
+            "church_name": "JESUS HOUSE",
+            "pastor_name": "BRO. MATTHEW AGUNBIADE",
+            "pastor_phone": "8126533668",
+            "address": "IGBINTEDO IWOYE, BESIDE CELESTIAL CHURCH."
+          },
+          {
+            "church_name": "RESTORATION",
+            "pastor_name": "BRO. JACOB IGRIS",
+            "pastor_phone": "815744118",
+            "address": "IWOYE TOWN, ORI OKE B/STOP, OWODE, YEWA SOUTH LOCAL GOVT, OGUN STATE."
+          }
+        ]
+      },
+      {
+        "area_name": "FOUNTAIN OF GRACE AREA",
+        "parishes": [
+          {
+            "church_name": "FOUNTAIN OF GRACE",
+            "pastor_name": "PASTOR SHOBIYE ROTIMI",
+            "pastor_phone": "8176735920",
+            "address": "Ipake Yewa Ogun State"
+          },
+          {
+            "church_name": "TERBANACLE OF FREEDOM",
+            "pastor_name": "BROTHER DANIEL AKA",
+            "pastor_phone": "8035428700",
+            "address": "Akinlade Via Ilaro, Ogun State"
+          }
+        ]
+      },
+      {
+        "area_name": "GOOD SHEPHERD AREA",
+        "parishes": [
+          {
+            "church_name": "GOOD SHEPHERD",
+            "pastor_name": "PASTOR ADEJUMO ABAYOMI",
+            "pastor_phone": "8036483652",
+            "address": "By Emmanuel Street off Eniola Igbusi"
+          },
+          {
+            "church_name": "OVERCOMER",
+            "pastor_name": "ADEWOYE ABIMBOLA",
+            "pastor_phone": "7062417168",
+            "address": "21 Bamidele Olujimi Street,Abule Igbusi"
+          },
+          {
+            "church_name": "THRONE OF HIS GLORY",
+            "pastor_name": "DCN AKINOLA GABRIEL GBEMI",
+            "pastor_phone": "8069331353",
+            "address": "Back of sawmill Ilepa Ogun State"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "MIRACLE ZONE",
+    "areas": [
+      {
+        "area_name": "MIRACLE AREA",
+        "parishes": [
+          {
+            "church_name": "MIRACLE",
+            "pastor_name": "PASTOR AYORINDE EMMANUEL OLAMILEKAN",
+            "pastor_phone": "8039634905",
+            "address": "3 WILLIAM ESTATE IGBEREN OTA"
+          },
+          {
+            "church_name": "FOUNTAIN OF LIFE PARISH",
+            "pastor_name": "OKIOKPA SAMUEL OKIMUTE",
+            "pastor_phone": "8134923316",
+            "address": "IGBEREN OTA"
+          },
+          {
+            "church_name": "GATE OF VICTORY",
+            "pastor_name": "BRO. BELLO OLUWASEYI",
+            "pastor_phone": "8164635518",
+            "address": "MESSAN VILLAGE, IJU OTA, ATAN."
+          },
+          {
+            "church_name": "LAND OF PEACE",
+            "pastor_name": "OLORUNFEMI EMMANUEL SUNDAY",
+            "pastor_phone": "8052595509",
+            "address": "1, Unity Street, Ajenifuja, igbeinrem, Ota"
+          }
+        ]
+      },
+      {
+        "area_name": "GREATER HEIGHT AREA",
+        "parishes": [
+          {
+            "church_name": "GREATER HEIGHT",
+            "pastor_name": "PASTOR ALONGE JULIUS",
+            "pastor_phone": "8165580788",
+            "address": "3 Kowope street BabaOde impetus onibuku Atan ota ogun state"
+          },
+          {
+            "church_name": "HEAVEN ON EARTH",
+            "pastor_name": "BRO. PETER OBI",
+            "pastor_phone": "8034146609",
+            "address": "Caterpillar Jesu, Baba Ode. Atan. Ado Odo Ota Local Government Area, Ogun State."
+          },
+          {
+            "church_name": "THE RIGHTEOUS ASSEMBLY",
+            "pastor_name": "NALE SUNNY",
+            "pastor_phone": "9072631127",
+            "address": "BABA PUPA BLOCK INDUSTRY, IDI ABA, BABA ODE, ONIBUKU OTA, OGUN STATE."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "SANCTUARY OF PEACE ZONE",
+    "areas": [
+      {
+        "area_name": "SANCTUARY OF PEACE AREA",
+        "parishes": [
+          {
+            "church_name": "SANCTUARY OF PEACE",
+            "pastor_name": "PASTOR OLUBANJO MIKE",
+            "pastor_phone": "8023939562",
+            "address": "50 Aina Aladi Off AIT Station Alagbado"
+          },
+          {
+            "church_name": "GOD WITH US",
+            "pastor_name": "DEACONESS ABIMBOLA SAMUEL",
+            "pastor_phone": "8089876261",
+            "address": "8, oni street Moshalasi bus stop Alagbado"
+          },
+          {
+            "church_name": "SOLID ROCK",
+            "pastor_name": "DEACON OGUNBIYI EBENEZER",
+            "pastor_phone": "8037304225",
+            "address": "15 Olubuloye Str. Off Jesu Oseun Str. Mashalashi"
+          },
+          {
+            "church_name": "TRINITY SANCTUARY",
+            "pastor_name": "KAZEEM ABRAHAM",
+            "pastor_phone": "8026266132",
+            "address": "OGUNWEDE TOWN COKER IFO, OGUN STATE"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "SANCTUARY OF SAINTS ZONE",
+    "areas": [
+      {
+        "area_name": "SANCTUARY OF SAINTS AREA",
+        "parishes": [
+          {
+            "church_name": "SANCTUARY OF SAINTS",
+            "pastor_name": "PASTOR FOLI SAMUEL",
+            "pastor_phone": "8121844402",
+            "address": "4 Olujimi Str. Suberu Oje, Alagbado"
+          },
+          {
+            "church_name": "FLOOD GATES OF LOVE",
+            "pastor_name": "DCN OLOGUN OLUMIDE",
+            "pastor_phone": "8055577031",
+            "address": "3, ILUPEJU STREET OKO FILLING, ILAPO, ALAGBADO"
+          },
+          {
+            "church_name": "KINGS THRONE",
+            "pastor_name": "BRO. AKANNI OLAMILEKAN JOSEPH",
+            "pastor_phone": "8027541961",
+            "address": "33B Temidire Avenue Aiye-Tobi Alagbado"
+          },
+          {
+            "church_name": "NEW SONG",
+            "pastor_name": "DCN. OLUWALENDE KEHINDE",
+            "pastor_phone": "8023907010",
+            "address": "39/40, Powerline, Meiran, Lagos."
+          }
+        ]
+      },
+      {
+        "area_name": "PROGRESS AREA",
+        "parishes": [
+          {
+            "church_name": "PROGRESS",
+            "pastor_name": "PASTOR BRODRICK KINGSLEY",
+            "pastor_phone": "8037454610",
+            "address": "3 Fasunlade st Area 1Estate Off Suberu Oje Fasunlade Close."
+          },
+          {
+            "church_name": "GRACE SANCTUARY",
+            "pastor_name": "DEACON OMONIYI ALABA",
+            "pastor_phone": "7011160561",
+            "address": "4fatoye way, Area 1 Estat"
+          },
+          {
+            "church_name": "HIGHER GROUND",
+            "pastor_name": "A/P MIRIAM UNLOSOR",
+            "pastor_phone": "8023190771",
+            "address": "13 Matthew Str Suberu Oje"
+          },
+          {
+            "church_name": "PALACE OF TESTIMONY",
+            "pastor_name": "MATTHIAS ELISHA",
+            "pastor_phone": "8106722336",
+            "address": "15 Adeniyi street Adura"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "SEED OF ABRAHAM ZONE",
+    "areas": [
+      {
+        "area_name": "SEED OF ABRAHAM AREA",
+        "parishes": [
+          {
+            "church_name": "SEED OF ABRAHAM",
+            "pastor_name": "PASTOR AKOSILE TAIWO ADEWUYI",
+            "pastor_phone": "8125180221",
+            "address": "Ajowa Estate, Ifo"
+          },
+          {
+            "church_name": "DIVINE FAVOUR",
+            "pastor_name": "DCN. UFFODU JOHN",
+            "pastor_phone": "8038992634",
+            "address": "BEHIND IYA WHOLESALE, ADEBAYO STR, GOSHEN AREA, IFO, OGUN STATE"
+          },
+          {
+            "church_name": "LION OF JUDAH",
+            "pastor_name": "FCN.. OYEWOLE NOAH",
+            "pastor_phone": "8023453370",
+            "address": "Balogun Tuntun, Ifo"
+          }
+        ]
+      },
+      {
+        "area_name": "NEW THING AREA",
+        "parishes": [
+          {
+            "church_name": "NEW THING",
+            "pastor_name": "A/P AKINYEMI PETER",
+            "pastor_phone": "8131148955",
+            "address": "Alhaji Muhammed street,valley view estate Arigbajo."
+          },
+          {
+            "church_name": "EMMANUEL PARISH",
+            "pastor_name": "ADEDEJI RUFUS YEMI",
+            "pastor_phone": "8033698841",
+            "address": "LLLLLLLLLL"
+          },
+          {
+            "church_name": "FRUITFUL BRANCH",
+            "pastor_name": "DCN. ADEKUNLE ADEBANJI",
+            "pastor_phone": "9033026492",
+            "address": "20, Peace Estate, Off Ejio Road"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "ULTIMATE BREAKTHROUGH ZONE",
+    "areas": [
+      {
+        "area_name": "ULTIMATE BREAKTHROUGH AREA",
+        "parishes": [
+          {
+            "church_name": "ULTIMATE BREAKTHROUGH",
+            "pastor_name": "PASTOR ADESINA JOSHUA",
+            "pastor_phone": "8035610595",
+            "address": "9 Omorege Str. Off AIT Rd"
+          },
+          {
+            "church_name": "MOUNT ZION",
+            "pastor_name": "DEACON AYANFE OLUYEMI JAMES",
+            "pastor_phone": "8069408434",
+            "address": "27 Ifelodun Str Off Ibari Rd"
+          },
+          {
+            "church_name": "POWER OF HIS RESURRECTION",
+            "pastor_name": "DEACON SHODIYA PAUL ABIODUN",
+            "pastor_phone": "8033154823",
+            "address": "74 AIT Rd Alagbado"
+          }
+        ]
+      },
+      {
+        "area_name": "OVERCOMER ASSEMBLY AREA",
+        "parishes": [
+          {
+            "church_name": "OVERCOMER ASSEMBLY",
+            "pastor_name": "PASTOR KOMOLAFE FELIX",
+            "pastor_phone": "8055009988",
+            "address": "12 Abel Famodu Str. Ogun State"
+          },
+          {
+            "church_name": "CITY OF GOD PARISH",
+            "pastor_name": "DEAC. ABIJO OLUSEGUN RAFIU",
+            "pastor_phone": "8136608860",
+            "address": "12, COOPERATE STREET, OPPOSITE UNITY CRESCENT, ONIWON ILOGBO, OTA, OGUN STATE"
+          },
+          {
+            "church_name": "DOUBLE PORTION",
+            "pastor_name": "ABRAHAM SHAIBU ENAIFOGHE",
+            "pastor_phone": "8037480084",
+            "address": "AIT HOUSING ESTATE, OLORUNLEKE ADO-ODO LGA, OGUN STATE."
+          },
+          {
+            "church_name": "HOUSE OF DAVID",
+            "pastor_name": "A/P SUNDAY OLATUNJI",
+            "pastor_phone": "8037007570",
+            "address": "1, OMOYELE STR, OGUN STATE"
+          }
+        ]
+      },
+      {
+        "area_name": "THRONE OF MERCY AREA",
+        "parishes": [
+          {
+            "church_name": "THRONE OF MERCY",
+            "pastor_name": "OLUWASEUN WASIU ADEBOWALE",
+            "pastor_phone": "8038295586",
+            "address": "32, Ajayi Alder Street, Awolumate Alagbado"
+          },
+          {
+            "church_name": "CITY OF DAVID",
+            "pastor_name": "DCN. SUBAIR ABIODUN",
+            "pastor_phone": "8037261070",
+            "address": "16 Rev. John Ogunbiyi Str. S. O. Rd. Alagbado"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "zone_name": "WINNERS ZONE",
+    "areas": [
+      {
+        "area_name": "WINNERS AREA",
+        "parishes": [
+          {
+            "church_name": "WINNERS",
+            "pastor_name": "PASTOR AYODEJI ARUNA",
+            "pastor_phone": "8023109376",
+            "address": "29 Ogunrinde Str., Alagbado"
+          }
+        ]
+      }
+    ]
+  }
+]

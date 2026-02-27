@@ -1,29 +1,38 @@
+import { motion } from "motion/react";
+import { Link } from "react-router-dom";
+import CustomAnimations from "../../../../animations/custom";
 import { HeroImage, HeroVector } from "../../../../assets/images";
-import SectionWrapper from "../../../wrappers/SectionWrapper";
-import Button from "../../../elements/buttons/Button";
-import { LandingData } from "../../../../data";
-import HeroStat from "../../../elements/stats/HeroStat";
-import HeroSocialIcons from "../../global/SocialIcons/HeroSocialIcons";
-import { useResponsiveScreen } from "../../../../hooks";
 import {
   BlueGradientEllipse,
   OrangeGradientEllipse,
   OrangeGradientEllipse2,
 } from "../../../../assets/vectors";
+import { LandingData } from "../../../../data";
+import ParishData from "../../../../data/parish.json";
+import { useResponsiveScreen } from "../../../../hooks";
 import TextReveal from "../../../elements/animations/TextReveal";
-import { motion } from "motion/react";
-import CustomAnimations from "../../../../animations/custom";
+import Button from "../../../elements/buttons/Button";
+import HeroStat from "../../../elements/stats/HeroStat";
+import SectionWrapper from "../../../wrappers/SectionWrapper";
+import HeroSocialIcons from "../../global/SocialIcons/HeroSocialIcons";
 
 const Hero = () => {
   const { isSmallerDevices } = useResponsiveScreen();
   const { zoomAndFadeIn } = CustomAnimations;
+  const totalZones = ParishData.length;
+  const totalParishes = ParishData.reduce(
+    (acc, zone) =>
+      acc +
+      zone.areas.reduce((areaAcc, area) => areaAcc + area.parishes.length, 0),
+    0,
+  );
 
   return (
     <div className="relative flex items-center justify-center w-screen h-dvh max-h-[700px] bg-neutral overflow-hidden">
       {/* Bg Image */}
       <img
         src={HeroImage}
-        alt="Chruch Banner"
+        alt="Church Banner"
         className="w-full h-full object-cover"
       />
 
@@ -105,18 +114,24 @@ const Hero = () => {
             delay={0}
             className="flex items-center gap-2 text-gray-200"
           >
-            <p className="text-sm md:text-xl font-semibold whitespace-nowrap">
+            <Link
+              to="/parishes"
+              className="text-sm md:text-xl font-semibold whitespace-nowrap"
+            >
               Find parishes near you
-            </p>
+            </Link>
             <i className="mgc_external_link_line"></i>
           </TextReveal>
         </div>
 
         {/* Stat */}
         <ul className="absolute bottom-8 left-0 w-full sm:w-fit flex items-center justify-center divide-x divide-gray-400">
-          {LandingData.hero.stat.map(({ label, value }, i) => (
-            <HeroStat key={i} label={label} value={value} />
-          ))}
+          {LandingData.hero.stat.map(({ label, value }, i) => {
+            let displayValue = value;
+            if (label === "Zonal Hq") displayValue = totalZones.toString();
+            if (label === "Parishes") displayValue = totalParishes.toString();
+            return <HeroStat key={i} label={label} value={displayValue} />;
+          })}
         </ul>
       </SectionWrapper>
     </div>

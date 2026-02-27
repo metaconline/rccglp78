@@ -14,7 +14,7 @@ const PageWrapper = ({
   return (
     <main
       style={{ backgroundImage: `url(${backgroundImageUrl})` }}
-      className={`w-screen min-h-dvh bg-cover bg-no-repeat ${className}`}
+      className={`w-full min-h-dvh bg-cover bg-no-repeat ${className}`}
     >
       {children}
     </main>

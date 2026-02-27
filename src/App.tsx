@@ -4,6 +4,7 @@ import useGlobalStore from "./stores/globalStore";
 import PageLoader from "./components/layout/loaders/PageLoader";
 import { useEffect } from "react";
 import { trackAssetsLoading, trackImagesLoading } from "./utils/assets.utils";
+import PublicWrapper from "./components/wrappers/PublicWrapper";
 
 const App = () => {
   const { appLoading, toggleAppLoading } = useGlobalStore();
@@ -27,8 +28,16 @@ const App = () => {
   return (
     <>
       <Routes>
-        {Pages.map(({ path, comp }, i) => (
-          <Route key={i} path={path} Component={comp} />
+        {Pages.map(({ path, comp: Component, pageName }, i) => (
+          <Route
+            key={i}
+            path={path}
+            element={
+              <PublicWrapper pageName={pageName}>
+                <Component />
+              </PublicWrapper>
+            }
+          />
         ))}
       </Routes>
     </>

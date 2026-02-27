@@ -17,7 +17,7 @@ interface IFooterSection {
 
 const Footer = () => {
   return (
-    <PageWrapper className="bg-footer-bg min-h-fit">
+    <PageWrapper className="bg-nav-bg min-h-fit">
       <SectionWrapper className="flex-col py-8 gap-10">
         {/* Main */}
         <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-10">

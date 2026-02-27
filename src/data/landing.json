@@ -130,8 +130,8 @@
   "findParish": {
     "data": [
       {
-        "name": "Open Heaven Mega Zone",
-        "pic": "Pst Felix Adeyinka",
+        "church_name": "Open Heaven Mega Zone",
+        "pastor_name": "Pst Felix Adeyinka",
         "address": "10, First Apex Road, off Alaso Bus stop, Amikanle, Alagbado, Lagos State.",
         "socials": [
           {
@@ -149,8 +149,8 @@
         ]
       },
       {
-        "name": "Open Heaven Mega Zone",
-        "pic": "Pst Felix Adeyinka",
+        "church_name": "Open Heaven Mega Zone",
+        "pastor_name": "Pst Felix Adeyinka",
         "address": "10, First Apex Road, off Alaso Bus stop, Amikanle, Alagbado, Lagos State.",
         "socials": [
           {
@@ -168,8 +168,8 @@
         ]
       },
       {
-        "name": "Open Heaven Mega Zone",
-        "pic": "Pst Felix Adeyinka",
+        "church_name": "Open Heaven Mega Zone",
+        "pastor_name": "Pst Felix Adeyinka",
         "address": "10, First Apex Road, off Alaso Bus stop, Amikanle, Alagbado, Lagos State.",
         "socials": [
           {

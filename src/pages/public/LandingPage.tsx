@@ -1,16 +1,16 @@
-import Header from "../../components/layout/global/headers/public/Header";
 import {
   ApostleStephen,
   FindParish,
-  Footer,
   Hero,
   LiveAndEvents,
   MainLibrary,
   PICP,
   Supports,
   Surrender,
+  WeeklyServices,
+  Testimonies,
+  LocationMap,
 } from "../../components/layout/pages/landing";
-import PageWrapper from "../../components/wrappers/PageWrapper";
 import { usePageTitle } from "../../hooks";
 
 const LandingPage = () => {
@@ -18,8 +18,7 @@ const LandingPage = () => {
   usePageTitle("Welcome To Breakthrough Cathedral");
 
   return (
-    <PageWrapper>
-      <Header />
+    <>
       <Hero />
       <ApostleStephen />
       <LiveAndEvents />
@@ -28,8 +27,10 @@ const LandingPage = () => {
       <PICP />
       <Surrender />
       <FindParish />
-      <Footer />
-    </PageWrapper>
+      <WeeklyServices />
+      <Testimonies />
+      <LocationMap />
+    </>
   );
 };
 

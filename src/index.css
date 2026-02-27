@@ -58,6 +58,18 @@
 
   /* Fonts */
   --font-jakarta-sans: "Plus Jakarta Sans", sans-serif;
+
+  /* Animations for Carousel */
+  --animate-marquee: marquee 90s linear infinite;
+
+  @keyframes marquee {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(calc(-50%));
+    }
+  }
 }
 
 @layer base {

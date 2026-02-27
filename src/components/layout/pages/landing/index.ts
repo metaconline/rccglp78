@@ -6,6 +6,9 @@ import MainLibrary from "./MainLibrary";
 import PICP from "./PICP";
 import Surrender from "./Surrender";
 import FindParish from "./FindParish";
+import WeeklyServices from "./WeeklyServices";
+import Testimonies from "./Testimonies";
+import LocationMap from "./LocationMap";
 import Footer from "./Footer";
 
 export {
@@ -17,5 +20,8 @@ export {
   PICP,
   Surrender,
   FindParish,
+  WeeklyServices,
+  Testimonies,
+  LocationMap,
   Footer,
 };

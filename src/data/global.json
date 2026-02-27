@@ -5,19 +5,19 @@
       "destination": "/"
     },
     {
-      "label": "Who Are We",
-      "destination": "/who-are-we"
+      "label": "Who We Are",
+      "destination": "/about-us"
     },
     {
-      "label": "Online Giving",
-      "destination": "/online-giving"
+      "label": "Give Online",
+      "destination": "/give-online"
     },
     {
-      "label": "Media Resources",
-      "destination": "/media-resources"
+      "label": "Media",
+      "destination": "/media"
     },
     {
-      "label": "Prayer Request",
+      "label": "Prayer Requests",
       "destination": "/prayer-request"
     }
   ],

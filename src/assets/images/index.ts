@@ -1,14 +1,18 @@
-import HeroImage from "./hero.svg";
-import RccgLogo from "./rccg-logo.svg";
-import HeroVector from "./hero-vector.svg";
-import ApostleStephenImage from "./apostle-stephen.svg";
-import WatchLivePlaceholderImage from "./watch-live.svg";
-import EventPlaceholderImage from "./event-placeholder.svg";
-import TileBgImage from "./tile-bg.svg";
-import MainLibraryBgImage from "./main-library-bg.svg";
-import PICPimage from "./picp.svg";
-import CrowdImage from "./crowd.svg";
-import PaperTornImage from "./item-bg.svg";
+import HeroImage from "./hero.webp";
+import RccgLogo from "./rccg-logo.webp";
+import HeroVector from "./hero-vector.webp";
+import ApostleStephenImage from "./apostle-stephen.webp";
+import WatchLivePlaceholderImage from "./watch-live.webp";
+import EventPlaceholderImage from "./event-placeholder.webp";
+import TileBgImage from "./tile-bg.webp";
+import MainLibraryBgImage from "./main-library-bg.webp";
+import PICPimage from "./picp.webp";
+import CrowdImage from "./crowd.webp";
+import CrowdWorshippingImage from "./crowd-worshipping.webp";
+import PaperTornImage from "./item-bg.webp";
+import DiggingDeepImage from "./dds-weekly-program.jpeg";
+import HourOfMercy from "./hom-weekly-program.jpeg";
+import FaithClinicImage from "./fcs-weekly-program.jpeg";
 
 export {
   HeroImage,
@@ -21,5 +25,9 @@ export {
   MainLibraryBgImage,
   PICPimage,
   CrowdImage,
+  CrowdWorshippingImage,
   PaperTornImage,
+  DiggingDeepImage,
+  HourOfMercy,
+  FaithClinicImage,
 };
